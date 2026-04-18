@@ -1,0 +1,26 @@
+Arduino Uno - main circuit ang brain
+MPU6050 module - Gyroscope, measures angles, accelerometer
+2× Vibration motor modules (3-pin) 
+Breadboard - ang kanang white na gi butngan sa gyroscope
+Jumper wires(male to male) ang same end kay same pin
+Jumper wires(male to female) ang both end sa wire nay pin ang usa wala
+Switch  
+
+
+
+
+
+instruction incase lng
+
+First Download Arduino IDE
+- go to sketch 
+- go to library
+- manage library
+- tas search mpu6050 then download
+
+restart the ide
+
+tas place the source code if done ayaw na
+instert usb cable
+test run..
+
